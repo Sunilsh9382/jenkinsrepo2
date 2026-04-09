@@ -4,12 +4,12 @@ pipeline {
     stages {
         stage('stage1') {
             steps {
-                echo 'Hello World-Stage1'
+                echo 'Hello World-Stage-devopstraining'
             }
         }
         stage('stage2') {
             steps {
-                echo 'Hello World-stage2'
+                echo 'Hello World-stage-ecity'
             }
         }
     }
